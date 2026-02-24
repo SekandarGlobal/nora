@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Nora Collections</title>
+    <meta name="description" content="Secure checkout at Nora Collections - Premium Fashion UAE">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👗</text></svg>">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-pattern">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+    </div>
+
+    <!-- Checkout Header -->
+    <header class="checkout-header">
+        <a href="index.html" class="logo">
+            <span class="logo-text">NORA</span><span class="logo-dot"> Collections</span>
+        </a>
+        <div class="checkout-steps">
+            <div class="step active" data-step="1">
+                <span class="step-number">1</span>
+                <span class="step-label">Information</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step" data-step="2">
+                <span class="step-number">2</span>
+                <span class="step-label">Review</span>
+            </div>
+            <div class="step-line"></div>
+            <div class="step" data-step="3">
+                <span class="step-number">3</span>
+                <span class="step-label">Confirm</span>
+            </div>
+        </div>
+        <a href="index.html" class="back-to-shop">← Back to Shop</a>
+    </header>
+
+    <!-- Main Checkout Content -->
+    <main class="checkout-main">
+        <div class="checkout-container">
+            <!-- Left Column - Forms -->
+            <div class="checkout-forms">
+                <!-- Contact Information -->
+                <section class="checkout-section">
+                    <h2>Contact Information</h2>
+                    <form id="checkoutForm">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Email me with news and offers</label>
+                        </div>
+                </section>
+
+                <!-- Shipping Address - UAE Locations -->
+                <section class="checkout-section">
+                    <h2>Shipping Address</h2>
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" name="address" placeholder="Street address, building, villa" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="apartment">Apartment, suite, etc. (optional)</label>
+                        <input type="text" id="apartment" name="apartment">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <select id="city" name="city" required>
+                                <option value="">Select City</option>
+                                <option value="dubai">Dubai</option>
+                                <option value="abu-dhabi">Abu Dhabi</option>
+                                <option value="sharjah">Sharjah</option>
+                                <option value="ajman">Ajman</option>
+                                <option value="ras-al-khaimah">Ras Al Khaimah</option>
+                                <option value="fujairah">Fujairah</option>
+                                <option value="umm-al-quwain">Umm Al Quwain</option>
+                                <option value="al-ain">Al Ain</option>
+                            </select>
+                        </div>
+                        <div class="form-group half">
+                            <label for="area">Area</label>
+                            <input type="text" id="area" name="area" placeholder="e.g., JLT, Marina, Downtown">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="phone">Mobile Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+971 50 123 4567" required>
+                        </div>
+                        <div class="form-group half">
+                            <label for="emiratesId">Emirates ID (optional)</label>
+                            <input type="text" id="emiratesId" name="emiratesId" placeholder="For customs">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Payment Method - COD Only -->
+                <section class="checkout-section">
+                    <h2>Payment Method</h2>
+                    
+                    <!-- COD Only - No Card Payment -->
+                    <div class="cod-only-box">
+                        <div class="cod-icon">💵</div>
+                        <h3>Cash on Delivery</h3>
+                        <p>Pay with cash when your order is delivered to your doorstep.</p>
+                        <ul class="cod-benefits">
+                            <li>✓ Pay only when you receive</li>
+                            <li>✓ No online payment required</li>
+                            <li>✓ Available across UAE</li>
+                            <li>✓ Secure & Safe</li>
+                        </ul>
+                    </div>
+                    
+                    <input type="hidden" name="paymentMethod" value="cod">
+                </section>
+
+                <button type="submit" class="btn btn-primary btn-full checkout-btn">
+                    <span>Place Order - Pay on Delivery</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Right Column - Order Summary -->
+            <aside class="checkout-sidebar">
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-items" id="summaryItems"></div>
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="summarySubtotal">AED 0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span id="summaryShipping">Free</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>VAT (5%)</span>
+                            <span id="summaryTax">AED 0.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="summaryTotal">AED 0.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span>Secure Checkout</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="1" y="3" width="15" height="13"/>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                        <span>UAE Shipping</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                        <span>Easy Returns</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                        <span>Pay on Delivery</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-modal">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                    <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p>Thank you for your purchase. We've sent a confirmation email to <span id="confirmEmail"></span></p>
+            <div class="order-number">Order #<span id="orderNumber"></span></div>
+            <p class="cod-notice" id="codNotice">📦 Your order will be delivered within 2-4 business days. Please keep AED <span id="codAmount"></span> ready for the delivery person.</p>
+            <a href="index.html" class="btn btn-primary">Continue Shopping</a>
+        </div>
+    </div>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>
